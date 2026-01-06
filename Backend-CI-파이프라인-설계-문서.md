@@ -6,9 +6,9 @@
 <p>1.1 현재 개발 환경의 문제점</p>
 <ul>
 <li>코드 <strong><strong>충돌</strong>:</strong> 여러 개발자가 동시에 작업 시 빈번한 병합 충돌 발생 (어디부터 문제였는지 찾기 어렵다)</li>
-<li>빌드 ****환경 <strong><strong>불일치</strong>:</strong> 로컬에서는 동작하지만 서버에서 실패하는 상황</li>
-<li>수동 ****테스트 <strong><strong>한계</strong>:</strong> 배포 전 수동 검증으로 인한 휴먼 에러 및 시간 소모</li>
-<li>보안 ****취약점 <strong><strong>노출</strong>:</strong> 의존성 라이브러리의 알려진 취약점을 체크하지 못해 보안적인 리스크 발생</li>
+<li>빌드 환경 <strong><strong>불일치</strong>:</strong> 로컬에서는 동작하지만 서버에서 실패하는 상황</li>
+<li>수동 테스트 <strong><strong>한계</strong>:</strong> 배포 전 수동 검증으로 인한 휴먼 에러 및 시간 소모</li>
+<li>보안 취약점 <strong><strong>노출</strong>:</strong> 의존성 라이브러리의 알려진 취약점을 체크하지 못해 보안적인 리스크 발생</li>
 </ul>
 <p>1.2 CI 도입 기대 효과</p>
 <ul>
